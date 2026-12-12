@@ -1,0 +1,9 @@
+URL ANALYSIS
+
+URL:
+https://yznphish.example.invalid/secure/login?ref=8834211
+
+The URL includes a login-related path (/secure/login), and its domain does not
+match the PayPal brand used in the sender display name. The .invalid domain
+ending is reserved for non-functional example addresses, so this is a training
+URL rather than a live website. It was not opened.

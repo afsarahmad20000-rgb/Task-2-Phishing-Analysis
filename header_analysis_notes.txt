@@ -1,0 +1,18 @@
+HEADER ANALYSIS NOTES
+
+Tool: Google Admin Toolbox – Messageheader
+
+Results visible in the supplied screenshot:
+- SPF: FAIL (IP Unknown)
+- DKIM: FAIL (domain Unknown)
+- DMARC: FAIL
+
+Other details visible:
+- Sender display name: PayPal Security
+- Sender address: security@yznphish.com
+- Subject: Urgent: Your Account Has Been Limited - Verify Now
+- Attachment: Invoice_Statement.pdf
+- One routing hop is labelled "unknown"
+
+The screenshot shows the tool's displayed results. The unknown routing hop alone
+does not prove malicious activity. This is a synthetic training sample.

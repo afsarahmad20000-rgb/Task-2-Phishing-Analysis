@@ -1,0 +1,15 @@
+TASK 2 – SAMPLE EMAIL NOTES
+
+Display name: PayPal Security
+Sender address: security@yznphish.com
+Recipient: victim@example-corp.com
+Subject: Urgent: Your Account Has Been Limited - Verify Now
+
+URL found:
+https://yznphish.example.invalid/secure/login?ref=8834211
+
+Attachment listed:
+Invoice_Statement.pdf (application/pdf)
+
+This is a synthetic training sample. The .invalid URL is non-functional.
+The attachment was not opened. This file is a summary, not a raw .eml export.
